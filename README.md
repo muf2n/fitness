@@ -3,4 +3,4 @@
 Persönliche Fitness-App als Web-App fürs Handy.
 
 Name und Gruß für das Geschenk stehen oben in `gift.js`.
-Nach Änderungen in `sw.js` die Versionsnummer `fitness-3` erhöhen.
+Version: Zahl in `version.json`, `index.html` (APPV) und `sw.js` gemeinsam erhöhen.
